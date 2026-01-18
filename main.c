@@ -2,6 +2,8 @@
 
 int main(void) {
   char str[] = "hello";
-  printf("%s", str);
+  int i = 0;
+  for (i = 0; str[i] != '\n'; i++) ;
+  printf("%s %d", str, i);
   return 0;
 }
